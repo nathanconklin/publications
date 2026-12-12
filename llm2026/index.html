@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human-AI Chain-of-Thought · LLM 2026</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#281f21;--paper:#f8f7ef;--line:#ced4c8;--green:#164c40}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif}
+main,header{width:min(1120px,94%);margin:auto}
+header,.head,.controls,.actions,nav{display:flex;align-items:center;gap:12px}
+header,.head{justify-content:space-between}header{height:48px}.brand{font-weight:750}.brand b{color:#861f41}
+a{color:#861f41;text-underline-offset:3px}
+main{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:22px}
+.hero{grid-column:1/-1;background:#861f41;color:white;border-radius:14px;padding:18px 26px;border-left:6px solid #e5751f}
+h1,h2{font:normal clamp(32px,4vw,54px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0}
+h2{font-size:clamp(23px,2vw,32px)}.hero p{margin:7px 0 12px}.hero a{color:white}.hero .primary{background:#e5751f;color:#201512;padding:7px 14px;border-radius:20px;font-weight:bold;text-decoration:none}
+.head{margin-bottom:10px}.controls{gap:5px}button{font:inherit;color:#861f41;background:white;border:1px solid #ccbfc1;border-radius:20px;padding:4px 12px;cursor:pointer}button:disabled{opacity:.4}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+figure{margin:0;flex:0 0 100%;min-width:0;scroll-snap-align:start}
+figure button{width:100%;border:8px solid #eee8e5;overflow:hidden;display:block;background:#eee8e5;border-radius:12px;padding:0;cursor:zoom-in}
+figure img{pointer-events:none;user-select:none;display:block;width:100%;height:clamp(140px,calc(100svh - 344px),440px);object-fit:contain}
+figcaption{margin-top:6px;font-weight:600}#count{border-bottom:3px solid #e5751f;font-variant-numeric:tabular-nums}
+dl{margin:10px 0}dl div{border-bottom:1px solid #d6cdca;padding:4px 0}dt{font-weight:650}dd{margin:0;color:#554a4c;font-size:14px}nav{display:none}
+figure button[aria-pressed="true"]{touch-action:none;cursor:grab}
+footer{border-top:1px solid var(--line);border-bottom:0;font-size:14px}
+@media(max-width:759px){main{display:block}.hero{padding:15px;margin-bottom:16px}.actions{flex-wrap:wrap;gap:10px}nav{display:flex;gap:5px}nav button[aria-pressed=true]{background:#861f41;color:white}body[data-panel=gallery] #resources,body[data-panel=resources] #gallery{display:none}figure img{height:clamp(140px,calc(100svh - 430px),360px)}}
+.related-links{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+</style>
+</head>
+<body data-panel="gallery">
+<header><span class="brand"><b aria-hidden="true">◈</b>LLM 2026</span><nav aria-label="Sections"><button data-view="gallery" aria-pressed="true">Gallery</button><button data-view="resources" aria-pressed="false">Resources</button></nav></header>
+<main>
+<section class="hero"><h1>Human-AI <em>Chain-of-Thought</em></h1><p>A collaborative workspace for sensemaking, visualization, steering, validation, and trust.</p>
+<div class="actions"><a class="primary" href="https://github.com/nathanconklin/publications/blob/main/LLM2026%20-%20Human-AI%20Chain-of-Thought%2C%20a%20collaborative%20workspace%20for%20sensemaking%2C%20visualization%2C%20steering%2C%20validation%2C%20and%20trust.pdf">Read the paper ↗</a><a href="https://www.american-cse.org/LLM2026/">LLM 2026 Conference ↗</a></div></section>
+<section id="gallery"><div class="head"><h2>Workspace gallery</h2><div class="controls"><span id="count">1 / 6</span><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button></div></div>
+<div class="gallery" tabindex="0" aria-label="Workspace screenshots">
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Designing User Interactions"><img src="Designing%20User%20Interactions.jpg" alt="Designing User Interactions workspace screenshot"></button><figcaption>Designing User Interactions</figcaption></figure>
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Exploring Riemann Hypothesis"><img src="Exploring%20Riemann%20Hypothesis.jpg" alt="Exploring Riemann Hypothesis workspace screenshot"></button><figcaption>Exploring Riemann Hypothesis</figcaption></figure>
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Luxor Presentation"><img src="Luxor%20Presentation.png" alt="Luxor Presentation workspace screenshot"></button><figcaption>Luxor Presentation</figcaption></figure>
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Reasoning Selection"><img src="Reasoning%20Selection.jpg" alt="Reasoning Selection workspace screenshot"></button><figcaption>Reasoning Selection</figcaption></figure>
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Rubberband"><img src="Rubberband.jpg" alt="Rubberband workspace screenshot"></button><figcaption>Rubberband</figcaption></figure>
+<figure><button type="button" aria-pressed="false" aria-label="Zoom Full AI Stack"><img src="Full%20AI%20Stack.png" alt="Full AI Stack diagram"></button><figcaption>Full AI Stack</figcaption></figure>
+</div></section>
+<section id="resources"><h2>Project resources</h2><dl>
+<div><dt>Presentation slides</dt><dd>Coming soon</dd></div>
+<div><dt>YouTube video demo</dt><dd>Coming soon</dd></div>
+<div><dt>Supplemental YouTube demo</dt><dd><a href="https://www.youtube.com/watch?v=PkQVq_NszmI">Watch video ↗</a></dd></div>
+<div><dt>Project source code</dt><dd>Coming soon · GitHub repository is private</dd></div>
+<div><dt><a href="https://github.com/nathanconklin/publications">Other publications ↗</a></dt></div>
+</dl>
+<div class="related-links">
+<a href="https://www.linkedin.com/in/nathan-james-conklin/">LinkedIn profile ↗</a>
+<a href="https://sites.google.com/site/nathanconklin/">Nathan Conklin’s website ↗</a>
+<a href="https://wordpress.cs.vt.edu/infovis/">Virginia Tech InfoVis Lab ↗</a>
+</div></section></main>
+<script>
+const gallery = document.querySelector('.gallery');
+const figures = [...gallery.children];
+const prev = document.querySelector('#prev');
+const next = document.querySelector('#next');
+let resetZoom = () => {};
+function move(direction) {
+  resetZoom();
+  const distance = figures[1].offsetLeft - figures[0].offsetLeft;
+  gallery.scrollBy({left: direction * distance, behavior: 'instant'});
+  updateControls();
+}
+function updateControls() {
+  if (!gallery.clientWidth) return;
+  document.querySelector('#count').textContent = (1 + Math.round(gallery.scrollLeft / gallery.clientWidth)) + ' / ' + figures.length;
+  prev.disabled = gallery.scrollLeft <= 1;
+  next.disabled = gallery.scrollLeft >= gallery.scrollWidth - gallery.clientWidth - 1;
+}
+for (const button of document.querySelectorAll('[data-view]')) {
+  button.onclick = () => {
+    resetZoom();
+    document.body.dataset.panel = button.dataset.view;
+    for (const tab of document.querySelectorAll('[data-view]')) {
+      tab.setAttribute('aria-pressed', String(tab === button));
+    }
+    updateControls();
+  };
+}
+prev.onclick = () => move(-1);
+next.onclick = () => move(1);
+gallery.addEventListener('scroll', updateControls);
+window.addEventListener('resize', updateControls);
+updateControls();
+for (const figure of figures) {
+  const frame = figure.querySelector('button');
+  const img = frame.querySelector('img');
+  let active = false;
+  let x = 0, y = 0;
+  let drag = null;
+  let moved = false;
+
+  function pan(dx, dy) {
+    const fit = Math.min(img.clientWidth / img.naturalWidth, img.clientHeight / img.naturalHeight);
+    const limitX = Math.max(0, img.naturalWidth * fit - img.clientWidth / 2);
+    const limitY = Math.max(0, img.naturalHeight * fit - img.clientHeight / 2);
+    x = Math.max(-limitX, Math.min(limitX, x + dx));
+    y = Math.max(-limitY, Math.min(limitY, y + dy));
+    img.style.transform = `translate(${x}px, ${y}px) scale(2)`;
+  }
+  function fitImage() {
+    active = false;
+    drag = null;
+    x = y = 0;
+    img.style.transform = '';
+    frame.setAttribute('aria-pressed', 'false');
+  }
+  frame.onclick = event => {
+    if (moved && event.detail) return;
+    if (active) return fitImage();
+    if (!img.naturalWidth) return;
+    resetZoom();
+    resetZoom = fitImage;
+    active = true;
+    frame.setAttribute('aria-pressed', 'true');
+    const rect = frame.getBoundingClientRect();
+    pan(event.detail ? rect.left + rect.width / 2 - event.clientX : 0,
+        event.detail ? rect.top + rect.height / 2 - event.clientY : 0);
+  };
+  frame.onpointerdown = event => {
+    moved = false;
+    if (!active || !event.isPrimary || event.button !== 0) return;
+    frame.setPointerCapture(event.pointerId);
+    drag = {id:event.pointerId, x:event.clientX, y:event.clientY};
+  };
+  frame.onpointermove = event => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+    if (!moved && Math.hypot(dx, dy) < 4) return;
+    moved = true;
+    pan(dx, dy);
+    drag.x = event.clientX;
+    drag.y = event.clientY;
+  };
+  frame.onlostpointercapture = () => { drag = null; };
+  frame.onkeydown = event => {
+    if (!active) return;
+    const steps = {ArrowLeft:[40,0], ArrowRight:[-40,0], ArrowUp:[0,40], ArrowDown:[0,-40]};
+    if (event.key === 'Escape') fitImage();
+    else if (steps[event.key]) pan(...steps[event.key]);
+    else return;
+    event.preventDefault();
+  };
+  frame.onblur = fitImage;
+}
+gallery.addEventListener('scroll', () => resetZoom());
+window.addEventListener('resize', () => resetZoom());
+</script>
+</body></html>
